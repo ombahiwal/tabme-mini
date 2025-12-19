@@ -1,0 +1,75 @@
+{
+  "OrderList": {
+    "Order": {
+      "AddInfo": {
+        "PaymentType": "Online bezahlt",
+        "Comment": "This is a test order for WinOrder Integration - Email",
+        "Tip": 8.882,
+        "TransactionID": "FBAC76",
+        "DeliverLumpSum": 0,
+        "DiscountName": "TABMEIT",
+        "DiscountPercent": 20,
+        "DiscountValue": 17.764,
+        "DeliverType": "dine-in"
+      },
+      "ArticleList": {
+        "Article": [
+          {
+            "Price": "37.00",
+            "ArticleName": "Ramen",
+            "Count": 2,
+            "ArticleNo": "A6A7C1",
+            "Comment": ""
+          },
+          {
+            "Price": "12.99",
+            "ArticleName": "Udon Noodle Soup",
+            "Count": 1,
+            "ArticleNo": "A6A953",
+            "Comment": ""
+          },
+          {
+            "Price": "3.61",
+            "ArticleName": "French Fries",
+            "Count": 1,
+            "ArticleNo": "9035B4",
+            "Comment": "Seasoning- Oregano ; "
+          },
+          {
+            "Price": "8.22",
+            "ArticleName": "French Fries",
+            "Count": 2,
+            "ArticleNo": "9035B4",
+            "Comment": "Seasoning- Peri Peri, Oregano ; "
+          },
+          {
+            "Price": "27.00",
+            "ArticleName": "Daal Batti",
+            "Count": 1,
+            "ArticleNo": "FA77E5",
+            "Comment": "Test Cust- one, two ; Cust2- Test ; "
+          }
+        ]
+      },
+      "StoreData": {
+        "StoreID": "EB6CB3",
+        "StoreName": "Asian Fusion"
+      },
+      "ServerData": {
+        "Agent": "WinOrder V6.0.0.0 - Tabme"
+      },
+      "Customer": {
+        "DeliveryAddress": {
+          "PhoneNo": "--"
+        },
+        "CustomerNo": "bahiwal@aol.com",
+        "FirstName": "Omkar",
+        "LastName": "Bahiwal",
+        "Email": "bahiwal@aol.com"
+      },
+      "OrderID": "FBAC77"
+    },
+    "CreateDateTime": "2021-09-19T10:53:20.266Z"
+    
+  }
+}

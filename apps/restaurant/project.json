@@ -1,0 +1,37 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/restaurant/src",
+  "projectType": "application",
+  "tags": ["scope:restaurant", "type:frontend"],
+  "targets": {
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "apps/restaurant",
+        "command": "pnpm --filter '@tabme/restaurant' start"
+      }
+    },
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "apps/restaurant",
+        "command": "pnpm --filter '@tabme/restaurant' build"
+      },
+      "outputs": ["{projectRoot}/build"]
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "apps/restaurant",
+        "command": "pnpm --filter '@tabme/restaurant' test"
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "apps/restaurant",
+        "command": "echo 'Lint not yet configured for @tabme/restaurant'"
+      }
+    }
+  }
+}

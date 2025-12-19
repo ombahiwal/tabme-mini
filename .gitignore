@@ -1,0 +1,14 @@
+.env
+node_modules/
+dist/
+.pnp.cjs
+.pnp.loader.mjs
+.env.local
+.env.*.local
+apps/**/.env.local
+packages/**/dist
+apps/**/node_modules
+apps/**/build
+apps/**/coverage
+.nx/
+.docker-cache

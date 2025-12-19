@@ -1,0 +1,37 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/customer/src",
+  "projectType": "application",
+  "tags": ["scope:customer", "type:frontend"],
+  "targets": {
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "apps/customer",
+        "command": "pnpm --filter '@tabme/customer' start"
+      }
+    },
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "apps/customer",
+        "command": "pnpm --filter '@tabme/customer' build"
+      },
+      "outputs": ["{projectRoot}/build"]
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "apps/customer",
+        "command": "pnpm --filter '@tabme/customer' test"
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "apps/customer",
+        "command": "echo 'Lint not yet configured for @tabme/customer'"
+      }
+    }
+  }
+}

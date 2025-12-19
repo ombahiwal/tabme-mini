@@ -1,0 +1,28 @@
+{
+  "name": "tabme",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "nx run-many -t serve --projects @tabme/customer,@tabme/restaurant,@tabme/api --parallel",
+    "dev:infra": "docker compose -f docker/docker-compose.yml up mongo mongo-express maildev",
+    "dev:infra:down": "docker compose -f docker/docker-compose.yml down --remove-orphans",
+    "seed:demo": "nx run @tabme/api:seed-demo",
+    "build": "nx run-many -t build",
+    "lint": "nx run-many -t lint",
+    "test": "nx run-many -t test",
+    "format": "nx format:write"
+  },
+  "devDependencies": {
+    "@nx/devkit": "19.8.4",
+    "@nx/js": "19.8.4",
+    "@nx/node": "19.8.4",
+    "@nx/react": "19.8.4",
+    "@nx/workspace": "19.8.4",
+    "cross-env": "^10.1.0",
+    "eslint": "^8.57.0",
+    "nx": "19.8.4",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.5"
+  }
+}
